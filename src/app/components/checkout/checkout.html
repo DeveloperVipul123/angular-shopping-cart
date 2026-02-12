@@ -1,0 +1,33 @@
+<h2>Checkout</h2>
+
+<div class="checkout-container">
+
+  <!-- Left: Form -->
+  <div class="form-section">
+    <h3>Shipping Details</h3>
+
+    <input type="text" placeholder="Full Name" />
+    <input type="email" placeholder="Email Address" />
+    <input type="text" placeholder="Address" />
+    <input type="text" placeholder="City" />
+    <input type="text" placeholder="Pincode" />
+
+<button class="place-order" (click)="placeOrder()">Place Order</button>
+  </div>
+
+  <!-- Right: Summary -->
+  <div class="summary-section">
+    <h3>Order Summary</h3>
+
+    <div *ngFor="let item of cartItems" class="summary-item">
+      <span>{{ item.name }} (x{{ item.quantity }})</span>
+      <span>₹{{ item.price * item.quantity }}
+</span>
+    </div>
+
+    <hr />
+
+    <h3>Total: ₹{{ total }}</h3>
+  </div>
+
+</div>

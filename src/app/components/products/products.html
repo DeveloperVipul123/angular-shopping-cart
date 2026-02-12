@@ -1,0 +1,42 @@
+<h2>Laptops</h2>
+
+<div class="search-box">
+
+    <div class="filters">
+
+  <input
+    type="text"
+    placeholder="Search products..."
+    [(ngModel)]="searchText"
+  />
+
+    <select [(ngModel)]="selectedCategory">
+    <option value="">Laptop Categories</option>
+    <option *ngFor="let c of categories">{{ c }}</option>
+  </select>
+</div>
+
+<div class="sort-box">
+  <select [(ngModel)]="sortOrder">
+    <option value="">Sort by price</option>
+    <option value="low">Low → High</option>
+    <option value="high">High → Low</option>
+  </select>
+</div>
+</div>
+
+
+<div class="grid">
+  <div
+    class="card"
+    *ngFor="let p of filteredProducts"
+    (click)="goToDetails(p.id)"
+  >
+    <img [src]="p.image" alt="" />
+    <h3>{{ p.name }}</h3>
+    <p>₹{{ p.price }}</p>
+
+    <button (click)="addToCart(p, $event)">Add to Cart</button>
+  </div>
+</div>
+

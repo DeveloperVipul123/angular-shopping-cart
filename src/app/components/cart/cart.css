@@ -1,0 +1,95 @@
+.cart-container {
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+th {
+  background: #f0f3f7;
+  font-weight: 600;
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.product img {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.qty-controls button {
+  padding: 4px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #1976d2;
+  color: white;
+}
+
+.remove {
+  background: #e53935;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.clear {
+  background: #757575;
+}
+
+.checkout {
+  background: #43a047;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.empty {
+  font-size: 18px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+
+.checkout {
+  background: #43a047;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+}

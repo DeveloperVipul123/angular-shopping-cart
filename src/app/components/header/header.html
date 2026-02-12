@@ -1,0 +1,14 @@
+<nav class="nav">
+  <div class="logo">🛒 LAPTOP SHOP</div>
+
+  <div class="links">
+    <a routerLink="/">Products</a>
+  <a routerLink="/cart" class="cart-link">
+  🛒 Cart &nbsp;&nbsp;&nbsp;&nbsp;
+  <span class="badge" *ngIf="cartService.getCount() > 0">
+    {{ cartService.getCount() }}
+  </span>
+</a>
+
+  </div>
+</nav>

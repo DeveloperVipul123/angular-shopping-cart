@@ -1,0 +1,34 @@
+<div class="page">
+
+  <button class="back-btn" (click)="goBack()">← Back</button>
+
+  <div class="details-container" *ngIf="product">
+
+    <div class="image-section"> 
+      <img [src]="product.image" alt="{{ product.name }}">
+    </div>
+
+    <div class="info-section">
+      <h1>{{ product.name }}</h1>
+      <p class="price">₹ {{ product.price }}</p>
+<p class="desc">{{ product.description }}</p>
+
+<h3>Specifications</h3>
+<ul class="specs">
+  <li><b>Processor:</b> {{ product.specs.processor }}</li>
+  <li><b>RAM:</b> {{ product.specs.ram }}</li>
+  <li><b>Storage:</b> {{ product.specs.storage }}</li>
+  <li><b>Display:</b> {{ product.specs.display }}</li>
+  <li><b>Graphics:</b> {{ product.specs.graphics }}</li>
+  <li><b>Weight:</b> {{ product.specs.weight }}</li>
+  <li><b>Battery:</b> {{ product.specs.battery }}</li>
+  <li><b>OS:</b> {{ product.specs.os }}</li>
+</ul>
+
+
+      <button class="add-btn" (click)="addToCart($event)">Add to Cart</button>
+    </div>
+
+  </div>    
+
+</div>
